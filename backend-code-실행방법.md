@@ -59,7 +59,7 @@ database 생성을 해줍니다.
 create database 'name' character set utf8mb4 collate utf8mb4_general_ci;
 ```
 
-4. postman을 따라서 api를 실행해봅니다.(예시입니다)
+4. postman을 따라서 api를 실행해봅니다.(예시입니다)  
 https://documenter.getpostman.com/view/16450899/2s7YtTEuaX
 
 
