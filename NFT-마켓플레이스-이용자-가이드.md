@@ -24,7 +24,7 @@
 
 ## NFT 관련기능
 ### 1. NFT 생성(Mint)
-> (1) 로그인을 하고, 메타마스크를 실행하여 로그인합니다.(메타마스크 사용 가이드 참조)
+> (1) 로그인을 하고, 메타마스크를 실행하여 로그인합니다.([메타마스크 사용 가이드 참조](https://github.com/linkerverse/nft_marketplace/wiki/%EB%A9%94%ED%83%80%EB%A7%88%EC%8A%A4%ED%81%AC-%EC%84%A4%EC%B9%98-%EB%B0%8F-%EC%9D%B4%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C))
 ![image](https://user-images.githubusercontent.com/90954655/193976781-961b907d-41ca-4bb9-b42c-68d473c5e289.png)
 ![image](https://user-images.githubusercontent.com/90954655/193976800-b9ffbd36-900d-4905-b651-544b7c10b855.png)
 
