@@ -13,6 +13,7 @@ git clone https://github.com/linkerverse/nft_marketplace
 
 3. 프론트엔드 폴더로 이동합니다.
 ```
+cd NFT_MARKETPLACE
 cd frontend
 ```
 
