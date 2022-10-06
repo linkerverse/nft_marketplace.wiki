@@ -27,5 +27,5 @@ yarn install
 yarn start
 ```
 
-> ## 실행화면 예시
+## 실행화면 예시
 <img width="1649" alt="image" src="https://user-images.githubusercontent.com/90954655/194204207-8bca19ff-26d7-4e47-b8cd-9c29501182f3.png">
