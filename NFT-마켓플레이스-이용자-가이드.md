@@ -59,4 +59,34 @@
 > (3) 해당 임시 데이터는 NFT 생성 페이지(Mint)에서 확인 가능합니다.
 <img width="794" alt="image" src="https://user-images.githubusercontent.com/90954655/193977596-bbf7dfc4-e5d3-4a7a-8ccf-1ab9f8f68a41.png">
 
+### 2. NFT 보유목록 확인 및 판매등록
 
+> (1) 페이지 상단의 My Page 버튼을 클릭합니다.
+<img width="735" alt="image" src="https://user-images.githubusercontent.com/90954655/209514695-b0909d14-9cfe-46e8-be09-ae86daf8ccec.png">
+
+> (2) 연결 되어있는 메타마스크 계정이 보유한 NFT 목록을 페이지에서 확인할 수 있습니다.
+<img width="788" alt="image" src="https://user-images.githubusercontent.com/90954655/209514939-df04a4db-7a81-4440-b276-91cb03bce9b9.png">
+
+> (3) Sale Status가 True 상태일 때 판매등록이 가능합니다. False 상태일 경우 Approve를 눌러 거래 권한을 부여해야 합니다.
+<img width="770" alt="image" src="https://user-images.githubusercontent.com/90954655/209515206-7e923ab9-eea8-454c-b94d-2a49e9a85373.png">
+<img width="353" alt="image" src="https://user-images.githubusercontent.com/90954655/209515329-49ec4a4e-d83f-406c-b3fc-4936e7537b07.png">
+<img width="784" alt="image" src="https://user-images.githubusercontent.com/90954655/209515435-f2d145f3-73e4-4d66-a46a-838e5e51f35e.png">
+
+> (4) 원하는 판매금액을 작성하고 판매버튼을 누르면, 소정의 가스비를 지출하여 판매등록을 할 수 있습니다.
+<img width="774" alt="image" src="https://user-images.githubusercontent.com/90954655/209515645-8af9d688-1a98-4d10-b243-9d5c12ec7d29.png">
+<img width="766" alt="image" src="https://user-images.githubusercontent.com/90954655/209515770-f9ac6a57-d381-4536-8235-6f126be12864.png">
+
+### 3. 판매 중인 NFT 목록 확인 및 구매
+
+> (1) 페이지 상단의 Sale Page 버튼을 클릭합니다.
+<img width="670" alt="image" src="https://user-images.githubusercontent.com/90954655/209516542-2cb285ed-00fe-492b-b121-2b7e3d0cedc4.png">
+
+> (2) 현재 네트워크에 판매등록 되어있는 NFT 목록을 페이지에서 확인할 수 있습니다.
+<img width="696" alt="image" src="https://user-images.githubusercontent.com/90954655/209517060-8352c498-ea85-4b9a-8eae-fcddbea99964.png">
+
+> (3) 각 카드에는 가격과 구매버튼이 있습니다. 단, 본인이 판매등록한 카드는 구매할 수 없습니다.
+<img width="745" alt="image" src="https://user-images.githubusercontent.com/90954655/209517033-6b3a2ec1-3063-4cd6-88c8-6b987473e9c2.png">
+
+> (4) 구매한 카드는 My Page에서 확인할 수 있으며, 해당 NFT를 다시 판매할 수도 있습니다.
+<img width="728" alt="image" src="https://user-images.githubusercontent.com/90954655/209517389-10548931-57a9-458b-8612-723eb6ea548c.png">
+<img width="816" alt="image" src="https://user-images.githubusercontent.com/90954655/209517455-1f48f964-3478-454b-ad93-5c59efd6b00c.png">
