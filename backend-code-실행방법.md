@@ -68,9 +68,67 @@ create database 'name' character set utf8mb4 collate utf8mb4_general_ci;
 ```
 
 <br>
+
+4. django secrets.json file과 db_settings.py 에 값을 입력하세요.
+
+```
+# secrets.json
+{
+    "SECRET_KEY":"example11111", # 예시입니다.
+    "REFRESH_TOKEN_SECRET" : "example22222" # 예시입니다.
+}
+
+# db_settings.py
+
+LV_MYSQL = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql', 
+        'NAME': '', # 3번의 create database name
+        'USER': '', # default값은 root, 그 외에는 개인적으로 설정한 pc username
+        'PASSWORD': '', # default값은 빈값, 그 외에는 개인적으로 설정한 pc password
+        'HOST': '127.0.0.1', 
+        'PORT': '3306', 
+        'OPTIONS': {
+            'init_command': "SET sql_mode='STRICT_TRANS_TABLES'",
+            # 'sql_mode': 'traditional',
+        }
+    }
+}
+```
 <br>
 
-4. postman을 따라서 api를 실행해봅니다.(예시입니다)  
+5. DB migration 작업
+
+backend 디렉토리에 들어가서 명령어로 생성한 데이터베이스에 마이그레이션 작업 실행
+```
+python manage.py migrate 
+```
+
+<br>
+
+6. local pc ip 주소 알기
+
+- mac 기준입니다. 아래의 ip 값을 리액트 코드에 삽입하셔야합니다.
+
+```
+ipconfig getifaddr en0
+```
+
+<br>
+
+7. Django 서버 실행하시면 됩니다.
+
+```
+python manage.py runserver
+```
+
+<br>
+
+8. 이제 리액트를 실행시키시고 테스트를 실행합니다.
+
+<br>
+
+9. postman을 따라서 api를 실행해봅니다.(예시입니다)  
 https://documenter.getpostman.com/view/16450899/2s7YtTEuaX
 
 <br>
