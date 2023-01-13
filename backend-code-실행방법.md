@@ -38,6 +38,7 @@ pip install -r requirement.txt
 <br>
 
 3. Database를 선택해줍니다.
+
 이 프로젝트는 mac m1 그리고 mysql를 사용했습니다.
 
 mac m1 기준으로 homebrew가 설치되어있다고 가정하겠습니다.
@@ -108,7 +109,7 @@ python manage.py migrate
 
 6. local pc ip 주소 알기
 
-- mac 기준입니다. 아래의 ip 값을 리액트 코드에 삽입하셔야합니다.
+mac 기준입니다. 아래의 ip 값을 리액트 코드에 삽입하셔야합니다.
 
 ```
 ipconfig getifaddr en0
